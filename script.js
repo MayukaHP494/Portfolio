@@ -359,7 +359,7 @@ mechanicalElements.forEach(element => {
 
 // CV Download Configuration
 const cvConfig = {
-    driveLink: "https://drive.google.com/file/d/14flQtW4HxRfOHf-7e0d_MhNYJJho6c1e/view?usp=sharing", // Replace with your actual CV Google Drive link
+    driveLink: "cv.pdf", // CV served from this repository (previously a Google Drive link)
     fileName: "Mayuka_Hiranya_CV.pdf" // Your CV file name
 };
 
